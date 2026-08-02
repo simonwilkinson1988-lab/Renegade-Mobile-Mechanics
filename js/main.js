@@ -91,6 +91,26 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // Sticky Mobile CTA - show after scrolling past hero
+  const stickyCta = document.getElementById('sticky-cta');
+  if (stickyCta) {
+    let ctaVisible = false;
+    const showThreshold = 300;
+
+    function toggleStickyCta() {
+      if (window.scrollY > showThreshold && !ctaVisible) {
+        stickyCta.style.display = 'block';
+        ctaVisible = true;
+      } else if (window.scrollY <= showThreshold && ctaVisible) {
+        stickyCta.style.display = 'none';
+        ctaVisible = false;
+      }
+    }
+
+    window.addEventListener('scroll', toggleStickyCta, { passive: true });
+    toggleStickyCta();
+  }
+
   // Simple scroll animation for cards
   const observerOptions = {
     threshold: 0.1,
