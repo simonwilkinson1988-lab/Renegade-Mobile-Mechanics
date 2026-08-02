@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Renegade Mobile Mechanics - Local Mechanics You Can Trust</title>
-  <meta name="description" content="Get in touch with Renegade Mobile Mechanics. Call 07564790339 or fill in our form for a quick quote. Covering Leigh, Atherton, Wigan and surrounding areas.">
+  <title>Contact | Mobile Mechanic Skelmersdale | Renegade Mobile Mechanics</title>
+  <meta name="description" content="Get in touch with Renegade Mobile Mechanics in Skelmersdale. Call 07564 790339 for a free quote. Mobile mechanic covering Skelmersdale, Up Holland, Ormskirk and surrounding areas.">
+  <link rel="canonical" href="https://renegade-mobile-mechanics.vercel.app/contact.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,11 +18,12 @@
     <div class="container">
       <a href="index.html" class="logo">
         <span class="logo-main">Renegade</span>
-        <span class="logo-sub">Your Local Mobile Mechanics</span>
+        <span class="logo-sub">Mobile Mechanics Skelmersdale</span>
       </a>
       <nav class="nav-links">
         <a href="index.html">Home</a>
         <a href="services.html">Services</a>
+        <a href="areas.html">Areas</a>
         <a href="contact.html" class="active">Contact</a>
         <a href="about.html">About</a>
       </nav>
@@ -37,8 +39,8 @@
   <!-- Page Hero -->
   <section class="page-hero">
     <div class="container">
-      <h1>Contact</h1>
-      <p>We don't bite so don't think twice about firing us a message or quicker yet give us a call.</p>
+      <h1>Get In Touch</h1>
+      <p>Need a mobile mechanic in Skelmersdale? Give us a ring for the quickest response, or fill in the form and we'll get back to you.</p>
     </div>
   </section>
 
@@ -49,20 +51,36 @@
 
         <!-- Contact Info -->
         <div class="contact-info">
-          <h2>Get In Touch</h2>
-          <p>We don't bite so don't think twice about firing us a message or quicker yet give us a call on:</p>
+          <h2>Call For A Free Quote</h2>
+          <p>Quickest way to get a price is to give us a ring. Have your registration handy and we'll quote you in minutes - often while you're still on the phone.</p>
           
           <a href="tel:07564790339" class="contact-phone">
             &#128222; 07564 790339
           </a>
 
-          <p>Alternatively chuck your details in the form. Then tell us what the issue is, please ensure you include the make, model and your registration so when we call you we can have a quote to hand.</p>
+          <p>If you'd rather message, WhatsApp us on the same number or fill in the form. Include your reg and what's wrong and we'll get a quote back to you same day.</p>
           
-          <p>We cover <strong>Leigh, Atherton, Wigan</strong> and all surrounding areas.</p>
+          <h3>What We Need From You</h3>
+          <ul class="contact-list">
+            <li>Your vehicle registration (so we can look up the exact parts)</li>
+            <li>What's wrong / what you need doing</li>
+            <li>Your location (Skelmersdale, Up Holland, etc.)</li>
+            <li>Preferred day/time if you have one</li>
+          </ul>
+
+          <h3>Where We Cover</h3>
+          <p>We're based in <strong>Skelmersdale</strong> and cover Up Holland, Ormskirk, Rainford, Burscough, Parbold, Appley Bridge, Dalton, Newburgh, Lathom, Bickerstaffe and all surrounding areas. No call-out fee locally.</p>
+
+          <h3>Hours</h3>
+          <p><strong>Monday - Friday:</strong> 7am - 8pm</p>
+          <p><strong>Saturday:</strong> 8am - 5pm</p>
+          <p><strong>Sunday:</strong> Emergency call-outs only</p>
         </div>
 
         <!-- Contact Form -->
         <form class="contact-form" id="contact-form">
+          <h3 style="color: var(--gold); margin-bottom: 1.5rem; font-family: var(--font-heading); text-transform: uppercase; letter-spacing: 2px;">Request A Quote</h3>
+          
           <div class="form-row">
             <div class="form-group">
               <label for="firstName">First Name</label>
@@ -87,26 +105,32 @@
 
           <div class="form-row">
             <div class="form-group">
-              <label for="carMake">Make of Car</label>
-              <input type="text" id="carMake" name="carMake" required placeholder="e.g. Ford, Vauxhall">
+              <label for="carMake">Make of Vehicle</label>
+              <input type="text" id="carMake" name="carMake" required placeholder="e.g. Ford, Vauxhall, VW">
             </div>
             <div class="form-group">
-              <label for="carModel">Model of Car</label>
-              <input type="text" id="carModel" name="carModel" required placeholder="e.g. Focus, Corsa">
+              <label for="carModel">Model</label>
+              <input type="text" id="carModel" name="carModel" required placeholder="e.g. Focus, Corsa, Golf">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="registration">Registration</label>
+              <input type="text" id="registration" name="registration" required placeholder="e.g. AB12 CDE">
+            </div>
+            <div class="form-group">
+              <label for="location">Your Location</label>
+              <input type="text" id="location" name="location" placeholder="e.g. Skelmersdale, Up Holland">
             </div>
           </div>
 
           <div class="form-group">
-            <label for="registration">Car Registration</label>
-            <input type="text" id="registration" name="registration" required placeholder="e.g. AB12 CDE">
+            <label for="issues">What Do You Need Doing?</label>
+            <textarea id="issues" name="issues" required placeholder="Tell us what's wrong or what work you need. The more detail the better - we'll get a quote back to you same day."></textarea>
           </div>
 
-          <div class="form-group">
-            <label for="issues">What Are Your Issues?</label>
-            <textarea id="issues" name="issues" required placeholder="Tell us what's wrong and we'll get back to you with a quote..."></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+          <button type="submit" class="btn btn-primary form-submit">Send Quote Request</button>
         </form>
 
       </div>
@@ -119,23 +143,34 @@
       <div class="footer-content">
         <div class="footer-section">
           <h4>Renegade Mobile Mechanics</h4>
-          <p>Your local mobile mechanics covering Leigh, Atherton, Wigan and surrounding areas.</p>
+          <p>Your local mobile mechanics in Skelmersdale covering Up Holland, Ormskirk, Rainford, Burscough and all surrounding areas. We come to you.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Services</h4>
+          <a href="services.html">Car Servicing</a><br>
+          <a href="services.html">Brakes</a><br>
+          <a href="services.html">Diagnostics</a><br>
+          <a href="services.html">Clutches</a><br>
+          <a href="services.html">Timing Belts</a><br>
+          <a href="services.html">MOT Repairs</a>
         </div>
         <div class="footer-section">
           <h4>Quick Links</h4>
           <a href="index.html">Home</a><br>
           <a href="services.html">Services</a><br>
+          <a href="areas.html">Areas We Cover</a><br>
           <a href="contact.html">Contact</a><br>
           <a href="about.html">About</a>
         </div>
         <div class="footer-section">
           <h4>Get In Touch</h4>
           <p>Phone: <a href="tel:07564790339">07564 790339</a></p>
-          <p>Covering: Leigh, Atherton, Wigan &amp; surrounding areas</p>
+          <p>Covering: Skelmersdale, Up Holland, Ormskirk &amp; surrounding areas</p>
+          <p>Hours: Mon-Fri 7am-8pm, Sat 8am-5pm</p>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2024 Renegade Mobile Mechanics. All rights reserved.</p>
+        <p>&copy; 2024 Renegade Mobile Mechanics. Mobile mechanic Skelmersdale, Up Holland, Ormskirk and surrounding areas.</p>
       </div>
     </div>
   </footer>
