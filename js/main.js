@@ -46,7 +46,6 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
 
-      // Simple validation
       const requiredFields = form.querySelectorAll('[required]');
       let valid = true;
 
@@ -60,7 +59,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
 
       if (valid) {
-        // Show success message
         const btn = form.querySelector('.form-submit');
         const originalText = btn.textContent;
         btn.textContent = 'Message Sent!';
@@ -91,7 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Simple scroll animation for cards
+  // Scroll animation for cards and sections
   const observerOptions = {
     threshold: 0.1,
     rootMargin: '0px 0px -50px 0px'
@@ -106,7 +104,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, observerOptions);
 
-  document.querySelectorAll('.feature-card, .service-card, .why-us-item').forEach(el => {
+  // Apply scroll animations to all card-type elements
+  const animatedElements = document.querySelectorAll(
+    '.feature-card, .service-card, .why-us-item, .testimonial-card, .step-card, .faq-item, .service-preview-item, .area-card'
+  );
+
+  animatedElements.forEach(el => {
     el.style.opacity = '0';
     el.style.transform = 'translateY(20px)';
     el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
